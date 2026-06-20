@@ -1,6 +1,6 @@
 name: DonutHoppers
 main: com.donuthoppers.DonutHoppersPlugin
-version: 1.0.0
+version: 2.0.0
 api-version: 1.21
 load: STARTUP
 author: dominik-kaspar-dev
